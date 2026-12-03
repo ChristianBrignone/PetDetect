@@ -1,6 +1,6 @@
 # PetDetect - Android App to recognize your pet through AI :cat: :dog: :mag:
 
-(One day project)
+> One-day project from my university years at Sapienza University of Rome (2023), kept as it was.
 
 Authors: Christian Brignone, Gioia Mancini
 
